@@ -1,0 +1,6 @@
+requests>=2.31
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.1
+edge-tts>=7.0
+# optional, for captions on clips that keep their original audio:
+# faster-whisper>=1.0

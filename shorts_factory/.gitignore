@@ -1,0 +1,9 @@
+client_secret.json
+youtube_token.json
+tiktok_token.json
+state.json
+work/
+out/
+sources/*
+!sources/.gitkeep
+__pycache__/
